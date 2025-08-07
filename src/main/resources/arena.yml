@@ -1,0 +1,15 @@
+#rooms:
+#  REMOVE_BED:
+#    -
+#      pos1: "world,0,64,0,0,0"  # 区域对角坐标1
+#      pos2: "world,10,70,10,0,0" # 区域对角坐标2
+#      middle: "world,5,65,5,0,0" # 中心点坐标
+#      spawnRed: "world,2,65,2,90,0" # 红队出生点
+#      redBedHead: "world,2,65,2"
+#      spawnBlue: "world,8,65,8,-90,0" # 蓝队出生点
+#      blueBedHead: "world,2,65,2"
+#      spectator: "world,5,70,5,0,0" # 观战点
+#      maxPlayer: 2
+#
+#  # 可添加其他游戏类型配置（如DUO、SQUAD等）
+#  # 实际坐标可通过游戏内指令获取后替换

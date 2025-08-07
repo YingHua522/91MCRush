@@ -1,0 +1,9 @@
+name: 91MCRush
+version: 0.2.1
+main: cn.cyanbukkit.rush.cyanlib.launcher.CyanPluginLauncher
+description: An example plugin for CyanBukkit
+authors:
+  - Your Name
+website: https://cyanbukkit.cn
+softdepend:
+  - WorldLoader

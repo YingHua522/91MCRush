@@ -1,0 +1,13 @@
+MySQL:
+  driver: "com.mysql.cj.jdbc.Driver" # MySQL 8.0 如果是 MySQL 5.7 请使用 com.mysql.jdbc.Driver
+  url: "jdbc:mysql://localhost:3306/your_db" # 数据库地址
+  username: "your_username" # 数据库用户名
+  password: "your_password" # 数据库密码
+# 总时间就是超过这个时间就关闭服 分钟为单位
+MaxTimeSecond: 30
+# 返回大厅的大厅名字
+LobbyName: DT_Main
+LobbyLocation: "world,5,70,5,0,0"
+# 因为LMC也想用XD所有大厅物品功能全部都有指令 同时这个也控制出生点位置
+LobbyItemsEnable: true
+isLMC: false
